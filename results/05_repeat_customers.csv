@@ -1,0 +1,2 @@
+customers,repeat_customers,repeat_rate_pct,repeat_revenue_share_pct,avg_ltv_one_time_brl,avg_ltv_repeat_brl,median_days_to_2nd_order,pct_2nd_order_same_day,median_days_to_return_excl_same_day
+94707,2875,3.04,5.65,161.18,308.54,28.1,31.1,76.6

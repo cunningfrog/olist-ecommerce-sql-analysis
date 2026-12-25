@@ -1,0 +1,8 @@
+segment,customers,customer_share_pct,revenue_share_pct,avg_spend_brl,avg_recency_days
+New high spenders,14604,15.42,28.22,303.15,94
+Lost high spenders,13961,14.74,27.48,308.81,395
+Needs attention,18321,19.34,17.76,152.07,223
+Lost low spenders,22894,24.17,10.62,72.75,397
+New low spenders,22052,23.28,10.27,73.07,92
+Loyal - lapsing,1649,1.74,3.14,298.55,323
+Loyal - active,1226,1.29,2.52,321.97,91

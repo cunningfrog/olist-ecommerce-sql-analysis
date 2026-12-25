@@ -1,0 +1,32 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  analysis:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download the Olist dataset
+        run: ./scripts/download_data.sh
+
+      - name: Start PostgreSQL 16
+        run: docker compose up -d --wait
+
+      - name: Build database, run data quality checks and all analysis queries
+        run: docker compose exec -T -e PGUSER=postgres db ./scripts/run_all.sh
+
+      - name: Results in the repo must match a fresh run
+        run: git diff --exit-code results/
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Charts render
+        run: |
+          pip install -r requirements.txt
+          python scripts/make_charts.py

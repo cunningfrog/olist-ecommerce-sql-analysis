@@ -1,0 +1,10 @@
+payment_type,installments,orders,share_pct,avg_order_value_brl
+boleto,all,19479,19.9,144.66
+credit_card,all,73891,75.5,166.60
+credit_card,1 (paid in full),23674,24.2,100.85
+credit_card,2-3,22344,22.8,135.33
+credit_card,4-6,15922,16.3,182.11
+credit_card,7+,11951,12.2,334.65
+debit_card,all,1512,1.5,140.36
+voucher,all,3028,3.1,114.93
+ALL,all,97910,100.0,160.23

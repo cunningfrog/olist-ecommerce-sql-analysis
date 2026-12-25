@@ -1,0 +1,11 @@
+category_a,category_b,orders_together,support_pct,lift,share_of_all_pairs_pct
+bed_bath_table,furniture_decor,68,0.070,0.11,9.0
+bed_bath_table,home_confort,43,0.045,1.11,5.7
+furniture_decor,housewares,24,0.025,0.06,3.2
+baby,cool_stuff,20,0.021,0.19,2.7
+bed_bath_table,housewares,20,0.021,0.04,2.7
+baby,toys,19,0.020,0.17,2.5
+baby,bed_bath_table,17,0.018,0.06,2.3
+furniture_decor,garden_tools,17,0.018,0.07,2.3
+health_beauty,sports_leisure,14,0.015,0.02,1.9
+furniture_decor,home_construction,13,0.013,0.40,1.7
